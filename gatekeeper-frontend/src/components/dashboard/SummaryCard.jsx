@@ -1,0 +1,19 @@
+export function SummaryCard({ title, value, color = 'blue' }) {
+  const colorClasses = {
+    blue: 'bg-blue-50 border-blue-200 text-blue-700',
+    green: 'bg-green-50 border-green-200 text-green-700',
+    yellow: 'bg-yellow-50 border-yellow-200 text-yellow-700',
+    purple: 'bg-purple-50 border-purple-200 text-purple-700',
+    indigo: 'bg-indigo-50 border-indigo-200 text-indigo-700',
+  };
+
+  const cls = colorClasses[color] || colorClasses.blue;
+
+  return (
+    <div className={'rounded-lg border p-6 ' + cls}>
+      <p className='text-sm font-medium opacity-80'>{title}</p>
+      <p className='mt-2 text-3xl font-bold'>{value}</p>
+    </div>
+  );
+}
+
