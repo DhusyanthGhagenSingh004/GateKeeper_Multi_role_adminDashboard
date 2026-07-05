@@ -37,37 +37,6 @@ This project is intended for software engineering teams, technical interviewers,
 
 ---
 
-## Screenshots
-
-### Dashboard
-![Dashboard Placeholder](https://via.placeholder.com/1200x800?text=Dashboard+View)
-
-### Users
-![Users Placeholder](https://via.placeholder.com/1200x800?text=Users+Management)
-
-### Orders
-![Orders Placeholder](https://via.placeholder.com/1200x800?text=Orders+Management)
-
-### Login
-![Login Placeholder](https://via.placeholder.com/1200x800?text=Login+Screen)
-
-### Mobile View
-![Mobile Placeholder](https://via.placeholder.com/400x800?text=Mobile+Responsive+View)
-
-### Access Denied
-![Access Denied Placeholder](https://via.placeholder.com/1200x800?text=Access+Denied+State)
-
-### Loading State
-![Loading Placeholder](https://via.placeholder.com/1200x800?text=Skeleton+Loading+State)
-
-### Empty State
-![Empty Placeholder](https://via.placeholder.com/1200x800?text=Empty+Data+State)
-
-### Error State
-![Error Placeholder](https://via.placeholder.com/1200x800?text=Graceful+Error+State)
-
----
-
 ## Tech Stack
 
 ### Frontend
