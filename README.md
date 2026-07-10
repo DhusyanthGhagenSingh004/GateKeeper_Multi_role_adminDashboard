@@ -350,14 +350,3 @@ This repository serves as a practical demonstration of several advanced engineer
 * **Type-Safe Database Interactions:** Leveraging Prisma to guarantee data integrity between the Node.js runtime and PostgreSQL.
 
 ---
-
-## License
-
-This project is licensed under the MIT License - see the LICENSE file for details.
-
----
-
-## Author
-
-**Senior Full Stack Engineer**  
-Passionate about building secure, scalable, and intuitive web applications. Experienced in architecting enterprise-grade systems, mentoring developers, and maintaining high-quality open-source documentation.
